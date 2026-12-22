@@ -5,4 +5,4 @@ def tinh_gia(gia, phan_tram):
 
 gia = float(input())
 phan_tram = float(input())
-print(f"{tinh_gia(gia, phan_tram)}")
+print(f"{tinh_gia(gia, phan_tram):.2f}")
