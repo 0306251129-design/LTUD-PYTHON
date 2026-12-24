@@ -1,0 +1,9 @@
+a = int(input())
+b = int(input())
+
+boi = max(a, b)
+
+while boi % a != 0 or boi % b != 0:
+    boi += 1
+
+print(boi)
