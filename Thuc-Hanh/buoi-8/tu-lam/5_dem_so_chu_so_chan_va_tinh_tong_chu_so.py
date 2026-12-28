@@ -3,13 +3,13 @@ def thong_ke_chu_so(n):
     tong = 0
     if n == 0:
         return 1, 0
-   while n > 0:
-    chu_so = n % 10
-    if chu_so % 2 == 0:
-        dem = dem + 1
-    tong = tong + chu_so
-    n = n // 10
-return dem, tong
+    while n > 0:
+        chu_so = n % 10
+        if chu_so % 2 == 0:
+            dem = dem + 1
+        tong = tong + chu_so
+        n = n // 10
+    return dem, tong
 try:
     n = int(input("Hay nhap so nguyen khong am: "))
     if n >= 0:
