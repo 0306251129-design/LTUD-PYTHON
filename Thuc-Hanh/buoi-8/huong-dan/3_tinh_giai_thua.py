@@ -3,5 +3,10 @@ def giai_thua(n):
     for i in range(1, n + 1):
         tich *= i
     return tich
-n = int(input())
-print(giai_thua(n))
+try:
+    n = int(input("Hay nhap so nguyen khong am: "))
+    if n < 0:
+        raise ValueError
+    print("Giai thua la:", giai_thua(n))
+except ValueError:
+    print("Loi! Vui long nhap so nguyen khong am.")
